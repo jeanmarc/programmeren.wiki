@@ -67,7 +67,7 @@ Leg met behulp van een tekening uit hoe computers via netwerken met elkaar verbo
 ### Extra les - Hoe snel is een computer? (kan op elk moment ingelast worden)
 Hoe snel is een computer eigenlijk? De enorme rekenkracht van een computer is moeilijk voor te stellen. Door een vergelijking te maken van de tijd die computeronderdelen nodig hebben om iets te doen, met de 'normale' wereld, krijgen de leerlingen wat meer gevoel voor hoe krachtig computers zijn.
 
-Gebruik de tabel op deze wiki om tijd en gegevens-grootte toe te kunnen lichten
+Gebruik [de tabel](https://github.com/jeanmarc/programmeren/wiki/Computersnelheid) op deze wiki om tijd en gegevens-grootte toe te kunnen lichten
 
 
 ## Achtergrond
