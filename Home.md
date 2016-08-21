@@ -71,7 +71,7 @@ Gebruik [de tabel](https://github.com/jeanmarc/programmeren/wiki/Computersnelhei
 
 
 ## Achtergrond
-In schooljaar 2015-2016 heb ik voor de Montinischool in Baarn geassisteerd in het keuzeprogramma voor de bovenbouw. Tijdens dat programma konden leerlingen kiezen uit meerdere vakken die in blokken van 6 of 12 weken gedoceerd werden. Voor 'Leren Programmeren' is twee maal een 12-weken programma gedaan.
+In schooljaar 2015-2016 heb ik voor de Montinischool in Baarn geassisteerd in het keuzeprogramma voor de bovenbouw. Tijdens dat programma konden leerlingen kiezen uit meerdere vakken die in blokken van 6 of 12 weken gedoceerd werden. Voor 'Leren Programmeren' is twee maal een 12-weken programma gedaan (in totaal 4 groepen van elk 6 tot 8 leerlingen).
 
 Het uiteindelijke programma is beschreven op deze wiki, zodat het ook door andere docenten gegeven kan worden. Ik heb gebruik gemaakt van allerlei gratis op internet beschikbare trainingen. Helaas zijn er geen garanties dat de verwijzingen naar die trainingen blijven werken.
 
