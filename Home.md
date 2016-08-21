@@ -3,7 +3,9 @@
 ## Programma
 
 ### Week 1 - Binair tellen
-Uitleg over hoe de enen en nullen van een computer vertaald worden naar cijfers en letters. Gebaseerd op de les van Codekinderen (http://www.codekinderen.nl/leerling/unplugged/binair-tellen/)
+Uitleg over hoe de enen en nullen van een computer vertaald worden naar cijfers en letters. Gebaseerd op de les van Codekinderen (http://www.codekinderen.nl/leerling/unplugged/binair-tellen/).
+
+Prezi presentatie voor in de les: https://prezi.com/5erjdgzavt7a/leren-programmeren/
 
 ### Week 2
 ### Week 3
