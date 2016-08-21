@@ -1,0 +1,23 @@
+# Leren Programmeren voor Basisscholieren van groep 7 en 8.
+
+## Programma
+
+### Week 1
+
+### Week 2
+### Week 3
+### Week 4
+### Week 5
+### Week 6
+### Week 7
+### Week 8
+### Week 9
+### Week 10
+### Week 11
+### Week 12
+
+## Achtergrond
+In schooljaar 2015-2016 heb ik voor de Montinischool in Baarn geassisteerd in het keuzeprogramma voor de bovenbouw. Tijdens dat programma konden leerlingen kiezen uit meerdere vakken die in blokken van 6 of 12 weken gedoceerd werden. Voor 'Leren Programmeren' is twee maal een 12-weken programma gedaan.
+
+Het uiteindelijke programma is beschreven op deze wiki, zodat het ook door andere docenten gegeven kan worden. Ik heb gebruik gemaakt van allerlei gratis op internet beschikbare trainingen. Helaas zijn er geen garanties dat de verwijzingen naar die trainingen blijven werken.
+
