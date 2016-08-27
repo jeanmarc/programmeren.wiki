@@ -58,6 +58,8 @@ In een aantal lessen worden nu de beginselen van JavaScript uitgelegd. Via Codem
 ### Week 11 - Toets
 Toets-les. Als de leerlingen redelijk gevorderd zijn met de Codemonster lessen, kan een toets ingelast worden, om het begrip van de leerlingen te controleren. Laat ze de toets maken in ongeveer 20 minuten, waarna de antwoorden met ze besproken worden. Daardoor kunnen de begrippen die ze nog niet snappen opnieuw uitgelegd worden.
 
+De toets die ik gebruikt heb: https://github.com/jeanmarc/programmeren/blob/master/toets.pdf
+
 ### Extra les - Hoe werkt een computer? (kan op elk moment ingelast worden)
 Hoe werkt een computer? Neem een (oude) PC, die opengemaakt kan worden, mee naar school en laat de leerlingen de verschillende onderdelen benoemen.
 Beschrijf hoe de Processor (CPU) samenwerkt met het geheugen (RAM) en de videokaart (GPU) om beeld naar de monitor te sturen. Laat zien waar aansluitingen zitten voor stroom, toetsenbord, muis, printer, en netwerk. Leg uit hoe sommige onderdelen permanent stroom nodig hebben om informatie vast te houden, en andere ook zonder stroom gegevens vasthouden (harde schijven, SSD's en geheugenkaartjes)
